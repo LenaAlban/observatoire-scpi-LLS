@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-04T08:49:44+00:00",
+  "checkedAt": "2026-12-04T22:45:28+00:00",
   "refreshRequestId": "",
   "total": 32,
   "sourceAccessible": 22,
   "bulletinFound": 22,
   "retried": 32,
-  "remainingErrors": 4,
-  "remainingPartial": 6,
+  "remainingErrors": 5,
+  "remainingPartial": 5,
   "pdfRead": 24,
-  "updated": 3,
+  "updated": 0,
   "results": [
     {
       "id": "iroko-zen",
@@ -47,9 +47,7 @@
       "id": "pierval-sante",
       "name": "Pierval Santé",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.euryale-am.fr/nos-solutions/pierval/",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -140,9 +138,7 @@
       "id": "remake-live",
       "name": "Remake Live",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.remake.fr/remake-live",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -228,9 +224,7 @@
       "id": "altixia-cadence-xii",
       "name": "Altixia Cadence XII",
       "status": "partial",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF ancien effectivement lu (T2 2026) : rechercher le dernier bulletin publié ; valeur précédente conservée si besoin.",
       "source": "https://www.altixia.fr/scpi-cadence.php",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -1348,25 +1342,37 @@
     {
       "id": "transitions-europe",
       "name": "Transitions Europe",
-      "status": "partial",
+      "status": "error",
       "changes": [],
-      "message": "Source consultée ; PDF non confirmé (données précédentes conservées)",
+      "message": "Vérification automatique du site officiel impossible. Données précédentes conservées.",
+      "errorType": "unavailable",
       "source": "https://www.arkea-reim.com/immobilier/pa_89367/scpi-transitions-europe",
-      "pdfRead": "Bulletin PDF non vérifié automatiquement",
-      "pdfPeriod": "S1 2026",
-      "pdfSourceUrl": null,
-      "pdfVerifiedAt": null,
-      "pdfStale": false,
-      "pdfAllocation": null,
-      "pdfWarning": "Aucun PDF correspondant à la SCPI et à la période sur https://www.arkea-reim.com/immobilier/pa_89367/upload/docs/application/pdf/2026-10/te_t3-2026.pdf · Aucun PDF correspondant à la SCPI et à la période sur https://www.",
       "attempts": [
         {
           "url": "https://www.arkea-reim.com/immobilier/pa_89367/scpi-transitions-europe",
-          "status": "accessible",
-          "candidateCount": 13
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
+        },
+        {
+          "url": "https://arkea-reim.com/immobilier/pa_89367/scpi-transitions-europe",
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
+        },
+        {
+          "url": "https://www.arkea-reim.com/upload/docs/application/pdf/2026-05/arkea-reim-transition-europe-ra-2025_2026-05-18_18-57-3_193.pdf",
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
+        },
+        {
+          "url": "https://arkea-reim.com/upload/docs/application/pdf/2026-05/arkea-reim-transition-europe-ra-2025_2026-05-18_18-57-3_193.pdf",
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         }
-      ],
-      "fallbackUsed": false
+      ]
     },
     {
       "id": "epargne-pierre-europe",
