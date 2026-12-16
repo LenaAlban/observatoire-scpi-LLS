@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T02:38:28+00:00",
+  "checkedAt": "2026-12-16T17:31:09+00:00",
   "refreshRequestId": "",
   "total": 32,
   "sourceAccessible": 25,
@@ -8,7 +8,7 @@
   "remainingErrors": 1,
   "remainingPartial": 6,
   "pdfRead": 27,
-  "updated": 4,
+  "updated": 0,
   "results": [
     {
       "id": "iroko-zen",
@@ -47,9 +47,7 @@
       "id": "pierval-sante",
       "name": "Pierval Santé",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.euryale-am.fr/nos-solutions/pierval/",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -140,9 +138,7 @@
       "id": "remake-live",
       "name": "Remake Live",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.remake.fr/remake-live",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -228,9 +224,7 @@
       "id": "altixia-cadence-xii",
       "name": "Altixia Cadence XII",
       "status": "partial",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF ancien effectivement lu (T2 2026) : rechercher le dernier bulletin publié ; valeur précédente conservée si besoin.",
       "source": "https://www.altixia.fr/scpi-cadence.php",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -415,12 +409,12 @@
         {
           "url": "https://www.sofidy.com/actualites/scpi-sofidy-les-bulletins-trimestriels-du-3eme-trimestre-2026/",
           "status": "accessible",
-          "candidateCount": 64
+          "candidateCount": 4
         },
         {
           "url": "https://sofidy.com/actualites/scpi-sofidy-les-bulletins-trimestriels-du-3eme-trimestre-2026/",
           "status": "accessible",
-          "candidateCount": 64
+          "candidateCount": 4
         },
         {
           "url": "https://www.sofidy.com/documentation/",
@@ -445,12 +439,12 @@
         {
           "url": "https://www.sofidy.com/actualites/revue-mi-annee-valeurs-reconstitution-scpi-sofidy/",
           "status": "accessible",
-          "candidateCount": 67
+          "candidateCount": 8
         },
         {
           "url": "https://sofidy.com/actualites/revue-mi-annee-valeurs-reconstitution-scpi-sofidy/",
           "status": "accessible",
-          "candidateCount": 67
+          "candidateCount": 8
         },
         {
           "url": "https://www.sofidy.com/app/uploads/2026/04/efimmo-rapport-annuel-2025.pdf",
@@ -610,12 +604,12 @@
         {
           "url": "https://www.sofidy.com/actualites/scpi-sofidy-les-bulletins-trimestriels-du-3eme-trimestre-2026/",
           "status": "accessible",
-          "candidateCount": 64
+          "candidateCount": 4
         },
         {
           "url": "https://sofidy.com/actualites/scpi-sofidy-les-bulletins-trimestriels-du-3eme-trimestre-2026/",
           "status": "accessible",
-          "candidateCount": 64
+          "candidateCount": 4
         },
         {
           "url": "https://www.sofidy.com/documentation/",
@@ -630,12 +624,12 @@
         {
           "url": "https://www.sofidy.com/actualites/scpi-sofidy-les-bulletins-trimestriels-du-2eme-trimestre-2026/",
           "status": "accessible",
-          "candidateCount": 3
+          "candidateCount": 2
         },
         {
           "url": "https://sofidy.com/actualites/scpi-sofidy-les-bulletins-trimestriels-du-2eme-trimestre-2026/",
           "status": "accessible",
-          "candidateCount": 3
+          "candidateCount": 2
         },
         {
           "url": "https://www.sofidy.com/app/uploads/2026/04/immorente-rapport-annuel-2025.pdf",
@@ -1282,12 +1276,12 @@
         {
           "url": "https://www.sofidy.com/actualites/scpi-sofidy-les-bulletins-trimestriels-du-3eme-trimestre-2026/",
           "status": "accessible",
-          "candidateCount": 64
+          "candidateCount": 4
         },
         {
           "url": "https://sofidy.com/actualites/scpi-sofidy-les-bulletins-trimestriels-du-3eme-trimestre-2026/",
           "status": "accessible",
-          "candidateCount": 64
+          "candidateCount": 4
         },
         {
           "url": "https://www.sofidy.com/documentation/",
@@ -1333,37 +1327,25 @@
     {
       "id": "transitions-europe",
       "name": "Transitions Europe",
-      "status": "error",
+      "status": "partial",
       "changes": [],
-      "message": "Vérification automatique du site officiel impossible. Données précédentes conservées.",
-      "errorType": "unavailable",
+      "message": "Source consultée ; PDF non confirmé (données précédentes conservées)",
       "source": "https://www.arkea-reim.com/immobilier/pa_89367/scpi-transitions-europe",
+      "pdfRead": "Bulletin PDF non vérifié automatiquement",
+      "pdfPeriod": "S1 2026",
+      "pdfSourceUrl": null,
+      "pdfVerifiedAt": null,
+      "pdfStale": false,
+      "pdfAllocation": null,
+      "pdfWarning": "Aucun PDF correspondant à la SCPI et à la période sur https://www.arkea-reim.com/immobilier/pa_89367/upload/docs/application/pdf/2026-10/te_t3-2026.pdf · Aucun PDF correspondant à la SCPI et à la période sur https://www.",
       "attempts": [
         {
           "url": "https://www.arkea-reim.com/immobilier/pa_89367/scpi-transitions-europe",
-          "status": "error",
-          "kind": "timeout",
-          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
-        },
-        {
-          "url": "https://arkea-reim.com/immobilier/pa_89367/scpi-transitions-europe",
-          "status": "error",
-          "kind": "timeout",
-          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
-        },
-        {
-          "url": "https://www.arkea-reim.com/upload/docs/application/pdf/2026-05/arkea-reim-transition-europe-ra-2025_2026-05-18_18-57-3_193.pdf",
-          "status": "error",
-          "kind": "timeout",
-          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
-        },
-        {
-          "url": "https://arkea-reim.com/upload/docs/application/pdf/2026-05/arkea-reim-transition-europe-ra-2025_2026-05-18_18-57-3_193.pdf",
-          "status": "error",
-          "kind": "timeout",
-          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
+          "status": "accessible",
+          "candidateCount": 13
         }
-      ]
+      ],
+      "fallbackUsed": false
     },
     {
       "id": "epargne-pierre-europe",
@@ -1435,9 +1417,7 @@
       "id": "sofidy-europe-invest",
       "name": "Sofidy Europe Invest",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.sofidy.com/solutions/sofidy-europe-invest/",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -1471,12 +1451,12 @@
         {
           "url": "https://www.sofidy.com/actualites/scpi-sofidy-les-bulletins-trimestriels-du-3eme-trimestre-2026/",
           "status": "accessible",
-          "candidateCount": 64
+          "candidateCount": 4
         },
         {
           "url": "https://sofidy.com/actualites/scpi-sofidy-les-bulletins-trimestriels-du-3eme-trimestre-2026/",
           "status": "accessible",
-          "candidateCount": 64
+          "candidateCount": 4
         },
         {
           "url": "https://www.sofidy.com/documentation/",
@@ -1599,35 +1579,31 @@
     {
       "id": "paref-prima",
       "name": "PAREF Prima",
-      "status": "partial",
+      "status": "error",
       "changes": [],
-      "message": "Source consultée ; PDF non confirmé (données précédentes conservées)",
+      "message": "Vérification automatique du site officiel impossible. Données précédentes conservées.",
+      "errorType": "unavailable",
       "source": "https://paref-gestion.com/nos-scpi/paref-prima/",
-      "pdfRead": "Bulletin PDF non vérifié automatiquement",
-      "pdfPeriod": "T3 2026",
-      "pdfSourceUrl": "https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-2026-PAREF-Prima.pdf",
-      "pdfVerifiedAt": "2026-12-13",
-      "pdfStale": false,
-      "pdfAllocation": "Répartitions non extraites : texte graphique absent ou ambigu",
-      "pdfWarning": "Aucun PDF correspondant à la SCPI et à la période sur https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-202",
       "attempts": [
         {
           "url": "https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-2026-PAREF-Prima.pdf",
-          "status": "accessible",
-          "candidateCount": 0
+          "status": "error",
+          "kind": "unavailable",
+          "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
         },
         {
           "url": "https://paref-gestion.com/nos-scpi/paref-prima/",
-          "status": "accessible",
-          "candidateCount": 0
+          "status": "error",
+          "kind": "unavailable",
+          "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
         },
         {
           "url": "https://paref-gestion.com/documentation/",
-          "status": "accessible",
-          "candidateCount": 0
+          "status": "error",
+          "kind": "unavailable",
+          "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
         }
-      ],
-      "fallbackUsed": false
+      ]
     }
   ],
   "recentEvents": [
