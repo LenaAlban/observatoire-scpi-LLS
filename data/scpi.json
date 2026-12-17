@@ -8440,9 +8440,9 @@
     "keySource": null,
     "keyDate": null,
     "verification": "Bulletin officiel T3 2026 consulté",
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "officialSource": "https://paref-gestion.com/nos-scpi/paref-prima/",
-    "automatedCheck": "Source consultée ; PDF non confirmé (données précédentes conservées)",
+    "automatedCheck": "PDF officiel vérifié et indicateurs contrôlés",
     "publicationVerified": "Bulletin PDF officiel vérifié automatiquement (T3 2026).",
     "priceType": "Souscription",
     "priceSource": "https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-2026-PAREF-Prima.pdf",
@@ -8497,7 +8497,7 @@
       "bulletin": {
         "url": "https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-2026-PAREF-Prima.pdf",
         "date": "2026-09-30",
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-17",
         "method": "Lecture automatique du PDF officiel après contrôle du fonds et de la période."
       }
     },
@@ -8572,27 +8572,32 @@
     "sourceAttempts": [
       {
         "url": "https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-2026-PAREF-Prima.pdf",
-        "status": "accessible",
-        "candidateCount": 0
+        "status": "pdf_verifie",
+        "candidateCount": 1
       },
       {
         "url": "https://paref-gestion.com/nos-scpi/paref-prima/",
-        "status": "accessible",
-        "candidateCount": 0
+        "status": "error",
+        "kind": "unavailable",
+        "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
       },
       {
         "url": "https://paref-gestion.com/documentation/",
-        "status": "accessible",
-        "candidateCount": 0
+        "status": "error",
+        "kind": "unavailable",
+        "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
+      },
+      {
+        "url": "https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-2026-PAREF-Prima.pdf",
+        "status": "pdf_verifie"
       }
     ],
-    "sourceFallbackUsed": false,
+    "sourceFallbackUsed": true,
     "pdfAllocationStatus": "Répartitions non extraites : texte graphique absent ou ambigu",
-    "pdfVerifiedAt": "2026-12-13",
-    "pdfReadStatus": "Bulletin PDF non vérifié automatiquement",
+    "pdfVerifiedAt": "2026-12-17",
+    "pdfReadStatus": "PDF officiel lu (texte et positions)",
     "pdfSourceUrl": "https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-2026-PAREF-Prima.pdf",
     "bulletinSourceType": "pdf_verified",
-    "bulletinVerifiedAt": "2026-12-13",
-    "pdfWarning": "Aucun PDF correspondant à la SCPI et à la période sur https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-202"
+    "bulletinVerifiedAt": "2026-12-17"
   }
 ]
