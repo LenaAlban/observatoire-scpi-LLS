@@ -3494,7 +3494,7 @@
     "keySource": null,
     "keyDate": null,
     "verification": "À documenter",
-    "lastChecked": "2026-12-18",
+    "lastChecked": "2026-12-19",
     "officialSource": "https://www.aewpatrimoine.com/nos-produits/scpi-dimmobilier-dentreprise/laffitte-pierre",
     "automatedCheck": "PDF officiel vérifié et indicateurs contrôlés",
     "publicationVerified": "Bulletin PDF officiel vérifié automatiquement (T3 2026).",
@@ -3552,11 +3552,11 @@
       "bulletin": {
         "url": "https://www.aewpatrimoine.com/sites/default/files/2026-10/LAFFITTE%20PIERRE%20STI%203%C3%A8%20trimestre%202026.pdf",
         "date": "2026-09-30",
-        "verifiedAt": "2026-12-18",
+        "verifiedAt": "2026-12-19",
         "method": "Lecture automatique du PDF officiel après contrôle du fonds et de la période."
       }
     },
-    "pdfVerifiedAt": "2026-12-18",
+    "pdfVerifiedAt": "2026-12-19",
     "tdYear": 2025,
     "tofDate": "2026-06-30",
     "geoDate": "2025-12-31",
@@ -3680,7 +3680,7 @@
       }
     ],
     "bulletinSourceType": "pdf_verified",
-    "bulletinVerifiedAt": "2026-12-18"
+    "bulletinVerifiedAt": "2026-12-19"
   },
   {
     "id": "lf-europimmo",
@@ -6828,7 +6828,7 @@
     "keySource": "https://placement.meilleurtaux.com/scpi/meilleures-scpi/transitions-europe.html",
     "keyDate": null,
     "verification": "Allocations officielles ; expertise non datée",
-    "lastChecked": "2026-12-18",
+    "lastChecked": "2026-12-19",
     "mtxUrl": "https://placement.meilleurtaux.com/scpi/meilleures-scpi/transitions-europe.html",
     "keyNote": "Barème indicatif relevé sur Meilleurtaux Placement le 28/10/2026. Les durées non affichées ne sont pas extrapolées. À confirmer avant souscription.",
     "officialSource": "https://www.arkea-reim.com/immobilier/pa_89367/scpi-transitions-europe",
@@ -6874,7 +6874,7 @@
     },
     "pdfWarning": "Aucun PDF correspondant à la SCPI et à la période sur https://www.arkea-reim.com/immobilier/pa_89367/upload/docs/application/pdf/2026-10/te_t3-2026.pdf · Aucun PDF correspondant à la SCPI et à la période sur https://www.",
     "keySourceType": "Meilleurtaux Placement",
-    "keyVerifiedAt": "2026-12-18",
+    "keyVerifiedAt": "2026-12-19",
     "geoDate": "2026-09-30",
     "typesDate": "2026-09-30",
     "tdYear": 2025,
