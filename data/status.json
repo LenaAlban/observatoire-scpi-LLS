@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T12:48:10+00:00",
+  "checkedAt": "2026-12-20T19:30:43+00:00",
   "refreshRequestId": "",
   "total": 32,
   "sourceAccessible": 26,
@@ -8,7 +8,7 @@
   "remainingErrors": 0,
   "remainingPartial": 6,
   "pdfRead": 28,
-  "updated": 4,
+  "updated": 0,
   "results": [
     {
       "id": "iroko-zen",
@@ -47,9 +47,7 @@
       "id": "pierval-sante",
       "name": "Pierval Santé",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.euryale-am.fr/nos-solutions/pierval/",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -140,9 +138,7 @@
       "id": "remake-live",
       "name": "Remake Live",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.remake.fr/remake-live",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -228,9 +224,7 @@
       "id": "altixia-cadence-xii",
       "name": "Altixia Cadence XII",
       "status": "partial",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF ancien effectivement lu (T2 2026) : rechercher le dernier bulletin publié ; valeur précédente conservée si besoin.",
       "source": "https://www.altixia.fr/scpi-cadence.php",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -1423,9 +1417,7 @@
       "id": "sofidy-europe-invest",
       "name": "Sofidy Europe Invest",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.sofidy.com/solutions/sofidy-europe-invest/",
       "pdfRead": "PDF officiel lu (texte et positions)",
