@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T14:30:05+00:00",
+  "checkedAt": "2026-12-22T21:01:09+00:00",
   "refreshRequestId": "",
   "total": 32,
   "sourceAccessible": 27,
@@ -8,7 +8,7 @@
   "remainingErrors": 0,
   "remainingPartial": 5,
   "pdfRead": 29,
-  "updated": 5,
+  "updated": 0,
   "results": [
     {
       "id": "iroko-zen",
@@ -47,9 +47,7 @@
       "id": "pierval-sante",
       "name": "Pierval Santé",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.euryale-am.fr/nos-solutions/pierval/",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -140,9 +138,7 @@
       "id": "remake-live",
       "name": "Remake Live",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.remake.fr/remake-live",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -228,9 +224,7 @@
       "id": "altixia-cadence-xii",
       "name": "Altixia Cadence XII",
       "status": "partial",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF ancien effectivement lu (T2 2026) : rechercher le dernier bulletin publié ; valeur précédente conservée si besoin.",
       "source": "https://www.altixia.fr/scpi-cadence.php",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -1131,11 +1125,7 @@
       "id": "rivoli-avenir-patrimoine",
       "name": "Rivoli Avenir Patrimoine",
       "status": "ok",
-      "changes": [
-        "bulletin",
-        "tof",
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.amundi-immobilier.com/Local-content/Producsheet/SCPI/RIVOLI-AVENIR-PATRIMOINE/Documents",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -1165,6 +1155,16 @@
           "url": "https://amundi-immobilier.com/Local-content/Producsheet/SCPI/RIVOLI-AVENIR-PATRIMOINE/L-essentiel",
           "status": "accessible",
           "candidateCount": 18
+        },
+        {
+          "url": "https://www.amundi-immobilier.com/files/nuxeo/dl/3226ba0f-c231-4d94-8906-5c36cf5196b4?inline=",
+          "status": "pdf_verifie",
+          "candidateCount": 1
+        },
+        {
+          "url": "https://amundi-immobilier.com/files/nuxeo/dl/3226ba0f-c231-4d94-8906-5c36cf5196b4?inline=",
+          "status": "pdf_verifie",
+          "candidateCount": 1
         },
         {
           "url": "https://www.amundi-immobilier.com/ezjscore/call/ezjscamundibuzz%3A%3AsfForwardFront%3A%3AparamsList%3Dservice%3DProxyGedApi%26routeId%3D_dl_a93cfc80-5fa6-48ad-aff4-1c41e0e990b5",
@@ -1427,9 +1427,7 @@
       "id": "sofidy-europe-invest",
       "name": "Sofidy Europe Invest",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.sofidy.com/solutions/sofidy-europe-invest/",
       "pdfRead": "PDF officiel lu (texte et positions)",

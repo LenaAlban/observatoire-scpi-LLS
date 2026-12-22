@@ -5900,6 +5900,16 @@
         "candidateCount": 18
       },
       {
+        "url": "https://www.amundi-immobilier.com/files/nuxeo/dl/3226ba0f-c231-4d94-8906-5c36cf5196b4?inline=",
+        "status": "pdf_verifie",
+        "candidateCount": 1
+      },
+      {
+        "url": "https://amundi-immobilier.com/files/nuxeo/dl/3226ba0f-c231-4d94-8906-5c36cf5196b4?inline=",
+        "status": "pdf_verifie",
+        "candidateCount": 1
+      },
+      {
         "url": "https://www.amundi-immobilier.com/ezjscore/call/ezjscamundibuzz%3A%3AsfForwardFront%3A%3AparamsList%3Dservice%3DProxyGedApi%26routeId%3D_dl_a93cfc80-5fa6-48ad-aff4-1c41e0e990b5",
         "status": "pdf_non_confirme"
       },
