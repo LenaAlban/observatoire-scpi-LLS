@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T14:12:24+00:00",
+  "checkedAt": "2026-12-23T20:52:50+00:00",
   "refreshRequestId": "",
   "total": 32,
   "sourceAccessible": 26,
@@ -8,7 +8,7 @@
   "remainingErrors": 1,
   "remainingPartial": 5,
   "pdfRead": 28,
-  "updated": 5,
+  "updated": 0,
   "results": [
     {
       "id": "iroko-zen",
@@ -47,9 +47,7 @@
       "id": "pierval-sante",
       "name": "Pierval Santé",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.euryale-am.fr/nos-solutions/pierval/",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -140,9 +138,7 @@
       "id": "remake-live",
       "name": "Remake Live",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.remake.fr/remake-live",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -228,9 +224,7 @@
       "id": "altixia-cadence-xii",
       "name": "Altixia Cadence XII",
       "status": "partial",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF ancien effectivement lu (T2 2026) : rechercher le dernier bulletin publié ; valeur précédente conservée si besoin.",
       "source": "https://www.altixia.fr/scpi-cadence.php",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -509,58 +503,61 @@
     {
       "id": "ficommerce",
       "name": "Ficommerce",
-      "status": "ok",
+      "status": "error",
       "changes": [],
-      "message": "PDF officiel vérifié et indicateurs contrôlés",
+      "message": "Vérification automatique du site officiel impossible. Données précédentes conservées.",
+      "errorType": "unavailable",
       "source": "https://www.fiducial-gerance.fr/investir-en-scpi/nos-scpi/ficommerce-proximite",
-      "pdfRead": "PDF officiel lu (texte et positions)",
-      "pdfPeriod": "T3 2026",
-      "pdfSourceUrl": "https://www.fiducial-gerance.fr/content/download/582/file/BTI%20Ficommerce%20T3%202026%20WEB.pdf?version=11",
-      "pdfVerifiedAt": "2026-12-23",
-      "pdfStale": false,
-      "pdfAllocation": "Répartitions extraites : geo",
-      "pdfWarning": null,
       "attempts": [
         {
           "url": "https://www.fiducial-gerance.fr/content/download/582/file/BTI%20Ficommerce%20T3%202026%20WEB.pdf?version=11",
-          "status": "pdf_verifie",
-          "candidateCount": 1
+          "status": "error",
+          "kind": "http_503",
+          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
         },
         {
           "url": "https://fiducial-gerance.fr/content/download/582/file/BTI%20Ficommerce%20T3%202026%20WEB.pdf?version=11",
-          "status": "pdf_verifie",
-          "candidateCount": 1
+          "status": "error",
+          "kind": "http_503",
+          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
         },
         {
           "url": "https://www.fiducial-gerance.fr/investir-en-scpi/nos-scpi/ficommerce-proximite",
-          "status": "accessible",
-          "candidateCount": 6
+          "status": "error",
+          "kind": "http_503",
+          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
         },
         {
           "url": "https://fiducial-gerance.fr/investir-en-scpi/nos-scpi/ficommerce-proximite",
-          "status": "accessible",
-          "candidateCount": 6
+          "status": "error",
+          "kind": "http_503",
+          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
         },
         {
           "url": "https://www.fiducial-gerance.fr/content/download/1413/40299?version=3",
-          "status": "pdf_verifie",
-          "candidateCount": 1
+          "status": "error",
+          "kind": "http_503",
+          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
         },
         {
           "url": "https://fiducial-gerance.fr/content/download/1413/40299?version=3",
-          "status": "pdf_verifie",
-          "candidateCount": 1
+          "status": "error",
+          "kind": "http_503",
+          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
         },
         {
           "url": "https://www.fiducial-gerance.fr/content/download/578/file/Ficommerce%20Proximit%C3%A9%20-%20Rapport%20Annuel%202025.pdf?version=7",
-          "status": "pdf_non_confirme"
+          "status": "error",
+          "kind": "http_503",
+          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
         },
         {
           "url": "https://fiducial-gerance.fr/content/download/578/file/Ficommerce%20Proximit%C3%A9%20-%20Rapport%20Annuel%202025.pdf?version=7",
-          "status": "pdf_non_confirme"
+          "status": "error",
+          "kind": "http_503",
+          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
         }
-      ],
-      "fallbackUsed": true
+      ]
     },
     {
       "id": "immorente",
@@ -1131,9 +1128,7 @@
       "id": "rivoli-avenir-patrimoine",
       "name": "Rivoli Avenir Patrimoine",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.amundi-immobilier.com/Local-content/Producsheet/SCPI/RIVOLI-AVENIR-PATRIMOINE/Documents",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -1435,9 +1430,7 @@
       "id": "sofidy-europe-invest",
       "name": "Sofidy Europe Invest",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.sofidy.com/solutions/sofidy-europe-invest/",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -1599,17 +1592,22 @@
     {
       "id": "paref-prima",
       "name": "PAREF Prima",
-      "status": "error",
+      "status": "ok",
       "changes": [],
-      "message": "Vérification automatique du site officiel impossible. Données précédentes conservées.",
-      "errorType": "unavailable",
+      "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://paref-gestion.com/nos-scpi/paref-prima/",
+      "pdfRead": "PDF officiel lu (texte et positions)",
+      "pdfPeriod": "T3 2026",
+      "pdfSourceUrl": "https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-2026-PAREF-Prima.pdf",
+      "pdfVerifiedAt": "2026-12-23",
+      "pdfStale": false,
+      "pdfAllocation": "Répartitions non extraites : texte graphique absent ou ambigu",
+      "pdfWarning": null,
       "attempts": [
         {
           "url": "https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-2026-PAREF-Prima.pdf",
-          "status": "error",
-          "kind": "unavailable",
-          "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
+          "status": "pdf_verifie",
+          "candidateCount": 1
         },
         {
           "url": "https://paref-gestion.com/nos-scpi/paref-prima/",
@@ -1622,8 +1620,13 @@
           "status": "error",
           "kind": "unavailable",
           "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
+        },
+        {
+          "url": "https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-2026-PAREF-Prima.pdf",
+          "status": "pdf_verifie"
         }
-      ]
+      ],
+      "fallbackUsed": true
     }
   ],
   "recentEvents": [

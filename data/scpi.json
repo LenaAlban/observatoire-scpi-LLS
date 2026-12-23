@@ -8512,7 +8512,7 @@
     "keySource": null,
     "keyDate": null,
     "verification": "Bulletin officiel T3 2026 consulté",
-    "lastChecked": "2026-12-22",
+    "lastChecked": "2026-12-23",
     "officialSource": "https://paref-gestion.com/nos-scpi/paref-prima/",
     "automatedCheck": "PDF officiel vérifié et indicateurs contrôlés",
     "publicationVerified": "Bulletin PDF officiel vérifié automatiquement (T3 2026).",
@@ -8569,7 +8569,7 @@
       "bulletin": {
         "url": "https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-2026-PAREF-Prima.pdf",
         "date": "2026-09-30",
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "method": "Lecture automatique du PDF officiel après contrôle du fonds et de la période."
       }
     },
@@ -8666,10 +8666,10 @@
     ],
     "sourceFallbackUsed": true,
     "pdfAllocationStatus": "Répartitions non extraites : texte graphique absent ou ambigu",
-    "pdfVerifiedAt": "2026-12-22",
+    "pdfVerifiedAt": "2026-12-23",
     "pdfReadStatus": "PDF officiel lu (texte et positions)",
     "pdfSourceUrl": "https://paref-gestion.com/wp-content/uploads/2026/10/e6c74d0a-8f07-47d6-9472-2c1c076f174e-BTI-T3-2026-PAREF-Prima.pdf",
     "bulletinSourceType": "pdf_verified",
-    "bulletinVerifiedAt": "2026-12-22"
+    "bulletinVerifiedAt": "2026-12-23"
   }
 ]
