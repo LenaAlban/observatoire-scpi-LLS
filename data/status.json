@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-30T14:38:43+00:00",
+  "checkedAt": "2026-12-30T21:41:55+00:00",
   "refreshRequestId": "",
   "total": 32,
-  "sourceAccessible": 26,
-  "bulletinFound": 26,
+  "sourceAccessible": 25,
+  "bulletinFound": 25,
   "retried": 32,
-  "remainingErrors": 1,
-  "remainingPartial": 5,
-  "pdfRead": 28,
-  "updated": 5,
+  "remainingErrors": 4,
+  "remainingPartial": 3,
+  "pdfRead": 27,
+  "updated": 0,
   "results": [
     {
       "id": "iroko-zen",
@@ -47,9 +47,7 @@
       "id": "pierval-sante",
       "name": "Pierval Santé",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.euryale-am.fr/nos-solutions/pierval/",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -140,9 +138,7 @@
       "id": "remake-live",
       "name": "Remake Live",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.remake.fr/remake-live",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -191,22 +187,17 @@
     {
       "id": "actipierre-europe",
       "name": "AEW Commerces Europe (ex-Actipierre Europe)",
-      "status": "partial",
+      "status": "error",
       "changes": [],
-      "rejectedUpdates": [
-        "acquisitions (1 nouvelles)",
-        "bulletin"
-      ],
-      "message": "Actualisation rejetée avant publication : bulletin : date de référence future",
-      "validationIssues": [
-        "bulletin : date de référence future"
-      ],
+      "message": "Vérification automatique du site officiel impossible. Données précédentes conservées.",
+      "errorType": "unavailable",
       "source": "https://www.aewpatrimoine.com/nos-produits/scpi-dimmobilier-dentreprise/aew-commerces-europe",
       "attempts": [
         {
           "url": "https://www.aewpatrimoine.com/sites/default/files/2026-08/AEW%20COMMERCES%20EUROPE%20Bulletin%201er%20semestre%202026.pdf",
-          "status": "pdf_verifie",
-          "candidateCount": 1
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://aewpatrimoine.com/sites/default/files/2026-08/AEW%20COMMERCES%20EUROPE%20Bulletin%201er%20semestre%202026.pdf",
@@ -216,21 +207,35 @@
         },
         {
           "url": "https://www.aewpatrimoine.com/nos-produits/scpi-dimmobilier-dentreprise/aew-commerces-europe",
-          "status": "accessible",
-          "candidateCount": 36
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
+        },
+        {
+          "url": "https://aewpatrimoine.com/nos-produits/scpi-dimmobilier-dentreprise/aew-commerces-europe",
+          "status": "error",
+          "kind": "unavailable",
+          "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
+        },
+        {
+          "url": "https://www.aewpatrimoine.com/sites/default/files/2026-06/AEW_COMMERCES_EUROPE%20Rapport%20annuel%202025.pdf",
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
+        },
+        {
+          "url": "https://aewpatrimoine.com/sites/default/files/2026-06/AEW_COMMERCES_EUROPE%20Rapport%20annuel%202025.pdf",
+          "status": "error",
+          "kind": "unavailable",
+          "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
         }
-      ],
-      "fallbackUsed": true,
-      "pdfRead": null,
-      "pdfAllocation": null
+      ]
     },
     {
       "id": "altixia-cadence-xii",
       "name": "Altixia Cadence XII",
       "status": "partial",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF ancien effectivement lu (T2 2026) : rechercher le dernier bulletin publié ; valeur précédente conservée si besoin.",
       "source": "https://www.altixia.fr/scpi-cadence.php",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -349,22 +354,22 @@
         {
           "url": "https://www.amundi-immobilier.com/Local-content/Producsheet/SCPI/EDISSIMMO/Documents",
           "status": "accessible",
-          "candidateCount": 10
+          "candidateCount": 6
         },
         {
           "url": "https://amundi-immobilier.com/Local-content/Producsheet/SCPI/EDISSIMMO/Documents",
           "status": "accessible",
-          "candidateCount": 10
+          "candidateCount": 6
         },
         {
           "url": "https://www.amundi-immobilier.com/Local-content/Producsheet/SCPI/EDISSIMMO/L-essentiel",
           "status": "accessible",
-          "candidateCount": 10
+          "candidateCount": 6
         },
         {
           "url": "https://amundi-immobilier.com/Local-content/Producsheet/SCPI/EDISSIMMO/L-essentiel",
           "status": "accessible",
-          "candidateCount": 10
+          "candidateCount": 6
         },
         {
           "url": "https://www.amundi-immobilier.com/ezjscore/call/ezjscamundibuzz%3A%3AsfForwardFront%3A%3AparamsList%3Dservice%3DProxyGedApi%26routeId%3D_dl_05dd8d96-770e-40ad-b786-f1482ab0a0b1",
@@ -518,50 +523,50 @@
         {
           "url": "https://www.fiducial-gerance.fr/content/download/582/file/BTI%20Ficommerce%20T3%202026%20WEB.pdf?version=11",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://fiducial-gerance.fr/content/download/582/file/BTI%20Ficommerce%20T3%202026%20WEB.pdf?version=11",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://www.fiducial-gerance.fr/investir-en-scpi/nos-scpi/ficommerce-proximite",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://fiducial-gerance.fr/investir-en-scpi/nos-scpi/ficommerce-proximite",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://www.fiducial-gerance.fr/content/download/1413/40299?version=3",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://fiducial-gerance.fr/content/download/1413/40299?version=3",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://www.fiducial-gerance.fr/content/download/578/file/Ficommerce%20Proximit%C3%A9%20-%20Rapport%20Annuel%202025.pdf?version=7",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://fiducial-gerance.fr/content/download/578/file/Ficommerce%20Proximit%C3%A9%20-%20Rapport%20Annuel%202025.pdf?version=7",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         }
       ]
     },
@@ -654,22 +659,17 @@
     {
       "id": "laffitte-pierre",
       "name": "Laffitte Pierre",
-      "status": "ok",
+      "status": "error",
       "changes": [],
-      "message": "PDF officiel vérifié et indicateurs contrôlés",
+      "message": "Vérification automatique du site officiel impossible. Données précédentes conservées.",
+      "errorType": "unavailable",
       "source": "https://www.aewpatrimoine.com/nos-produits/scpi-dimmobilier-dentreprise/laffitte-pierre",
-      "pdfRead": "PDF officiel lu (texte et positions)",
-      "pdfPeriod": "T3 2026",
-      "pdfSourceUrl": "https://www.aewpatrimoine.com/sites/default/files/2026-10/LAFFITTE%20PIERRE%20STI%203%C3%A8%20trimestre%202026.pdf",
-      "pdfVerifiedAt": "2026-12-30",
-      "pdfStale": false,
-      "pdfAllocation": "Répartitions non extraites : texte graphique absent ou ambigu",
-      "pdfWarning": null,
       "attempts": [
         {
           "url": "https://www.aewpatrimoine.com/sites/default/files/2026-10/LAFFITTE%20PIERRE%20STI%203%C3%A8%20trimestre%202026.pdf",
-          "status": "pdf_verifie",
-          "candidateCount": 1
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://aewpatrimoine.com/sites/default/files/2026-10/LAFFITTE%20PIERRE%20STI%203%C3%A8%20trimestre%202026.pdf",
@@ -679,8 +679,9 @@
         },
         {
           "url": "https://www.aewpatrimoine.com/nos-produits/scpi-dimmobilier-dentreprise/laffitte-pierre",
-          "status": "accessible",
-          "candidateCount": 36
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://aewpatrimoine.com/nos-produits/scpi-dimmobilier-dentreprise/laffitte-pierre",
@@ -690,8 +691,9 @@
         },
         {
           "url": "https://www.aewpatrimoine.com/sites/default/files/2026-03/LAFFITTE%20PIERRE%202%C3%A8me%20semestre%202025.pdf",
-          "status": "pdf_verifie",
-          "candidateCount": 1
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://aewpatrimoine.com/sites/default/files/2026-03/LAFFITTE%20PIERRE%202%C3%A8me%20semestre%202025.pdf",
@@ -701,7 +703,9 @@
         },
         {
           "url": "https://www.aewpatrimoine.com/sites/default/files/2026-06/LAFFITTE_PIERRE_Rapport%20annuel%202025.pdf",
-          "status": "pdf_non_confirme"
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://aewpatrimoine.com/sites/default/files/2026-06/LAFFITTE_PIERRE_Rapport%20annuel%202025.pdf",
@@ -709,8 +713,7 @@
           "kind": "unavailable",
           "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
         }
-      ],
-      "fallbackUsed": true
+      ]
     },
     {
       "id": "lf-europimmo",
@@ -1134,9 +1137,7 @@
       "id": "rivoli-avenir-patrimoine",
       "name": "Rivoli Avenir Patrimoine",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.amundi-immobilier.com/Local-content/Producsheet/SCPI/RIVOLI-AVENIR-PATRIMOINE/Documents",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -1348,25 +1349,37 @@
     {
       "id": "transitions-europe",
       "name": "Transitions Europe",
-      "status": "partial",
+      "status": "error",
       "changes": [],
-      "message": "Source consultée ; PDF non confirmé (données précédentes conservées)",
+      "message": "Vérification automatique du site officiel impossible. Données précédentes conservées.",
+      "errorType": "unavailable",
       "source": "https://www.arkea-reim.com/immobilier/pa_89367/scpi-transitions-europe",
-      "pdfRead": "Bulletin PDF non vérifié automatiquement",
-      "pdfPeriod": "S1 2026",
-      "pdfSourceUrl": null,
-      "pdfVerifiedAt": null,
-      "pdfStale": false,
-      "pdfAllocation": null,
-      "pdfWarning": "Aucun PDF correspondant à la SCPI et à la période sur https://www.arkea-reim.com/immobilier/pa_89367/upload/docs/application/pdf/2026-10/te_t3-2026.pdf · Aucun PDF correspondant à la SCPI et à la période sur https://www.",
       "attempts": [
         {
           "url": "https://www.arkea-reim.com/immobilier/pa_89367/scpi-transitions-europe",
-          "status": "accessible",
-          "candidateCount": 13
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
+        },
+        {
+          "url": "https://arkea-reim.com/immobilier/pa_89367/scpi-transitions-europe",
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
+        },
+        {
+          "url": "https://www.arkea-reim.com/upload/docs/application/pdf/2026-05/arkea-reim-transition-europe-ra-2025_2026-05-18_18-57-3_193.pdf",
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
+        },
+        {
+          "url": "https://arkea-reim.com/upload/docs/application/pdf/2026-05/arkea-reim-transition-europe-ra-2025_2026-05-18_18-57-3_193.pdf",
+          "status": "error",
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         }
-      ],
-      "fallbackUsed": false
+      ]
     },
     {
       "id": "epargne-pierre-europe",
@@ -1438,9 +1451,7 @@
       "id": "sofidy-europe-invest",
       "name": "Sofidy Europe Invest",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.sofidy.com/solutions/sofidy-europe-invest/",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -2303,7 +2314,7 @@
   ],
   "eventsRecordedToday": 0,
   "bulletinEventsRecordedToday": 0,
-  "rejectedUpdates": 1,
+  "rejectedUpdates": 0,
   "quality": {
     "asOf": "2026-12-30",
     "affectedScpi": 26,
@@ -2874,5 +2885,5 @@
       }
     ]
   },
-  "fallbackRecovered": 19
+  "fallbackRecovered": 17
 }
