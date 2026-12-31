@@ -1404,6 +1404,22 @@
         "url": "https://www.aewpatrimoine.com/nos-produits/scpi-dimmobilier-dentreprise/aew-commerces-europe",
         "status": "accessible",
         "candidateCount": 36
+      },
+      {
+        "url": "https://aewpatrimoine.com/nos-produits/scpi-dimmobilier-dentreprise/aew-commerces-europe",
+        "status": "error",
+        "kind": "unavailable",
+        "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
+      },
+      {
+        "url": "https://www.aewpatrimoine.com/sites/default/files/2026-06/AEW_COMMERCES_EUROPE%20Rapport%20annuel%202025.pdf",
+        "status": "pdf_non_confirme"
+      },
+      {
+        "url": "https://aewpatrimoine.com/sites/default/files/2026-06/AEW_COMMERCES_EUROPE%20Rapport%20annuel%202025.pdf",
+        "status": "error",
+        "kind": "unavailable",
+        "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
       }
     ],
     "sourceFallbackUsed": true,

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T14:51:39+00:00",
+  "checkedAt": "2026-12-31T21:35:29+00:00",
   "refreshRequestId": "",
   "total": 32,
   "sourceAccessible": 27,
@@ -8,7 +8,7 @@
   "remainingErrors": 1,
   "remainingPartial": 4,
   "pdfRead": 29,
-  "updated": 6,
+  "updated": 0,
   "results": [
     {
       "id": "iroko-zen",
@@ -47,9 +47,7 @@
       "id": "pierval-sante",
       "name": "Pierval Santé",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.euryale-am.fr/nos-solutions/pierval/",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -140,9 +138,7 @@
       "id": "remake-live",
       "name": "Remake Live",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.remake.fr/remake-live",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -192,10 +188,7 @@
       "id": "actipierre-europe",
       "name": "AEW Commerces Europe (ex-Actipierre Europe)",
       "status": "ok",
-      "changes": [
-        "acquisitions (1 nouvelles)",
-        "bulletin"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.aewpatrimoine.com/nos-produits/scpi-dimmobilier-dentreprise/aew-commerces-europe",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -221,6 +214,22 @@
           "url": "https://www.aewpatrimoine.com/nos-produits/scpi-dimmobilier-dentreprise/aew-commerces-europe",
           "status": "accessible",
           "candidateCount": 36
+        },
+        {
+          "url": "https://aewpatrimoine.com/nos-produits/scpi-dimmobilier-dentreprise/aew-commerces-europe",
+          "status": "error",
+          "kind": "unavailable",
+          "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
+        },
+        {
+          "url": "https://www.aewpatrimoine.com/sites/default/files/2026-06/AEW_COMMERCES_EUROPE%20Rapport%20annuel%202025.pdf",
+          "status": "pdf_non_confirme"
+        },
+        {
+          "url": "https://aewpatrimoine.com/sites/default/files/2026-06/AEW_COMMERCES_EUROPE%20Rapport%20annuel%202025.pdf",
+          "status": "error",
+          "kind": "unavailable",
+          "detail": "Vérification automatique du site officiel impossible. Données précédentes conservées."
         }
       ],
       "fallbackUsed": true
@@ -229,9 +238,7 @@
       "id": "altixia-cadence-xii",
       "name": "Altixia Cadence XII",
       "status": "partial",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF ancien effectivement lu (T2 2026) : rechercher le dernier bulletin publié ; valeur précédente conservée si besoin.",
       "source": "https://www.altixia.fr/scpi-cadence.php",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -519,50 +526,50 @@
         {
           "url": "https://www.fiducial-gerance.fr/content/download/582/file/BTI%20Ficommerce%20T3%202026%20WEB.pdf?version=11",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://fiducial-gerance.fr/content/download/582/file/BTI%20Ficommerce%20T3%202026%20WEB.pdf?version=11",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://www.fiducial-gerance.fr/investir-en-scpi/nos-scpi/ficommerce-proximite",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://fiducial-gerance.fr/investir-en-scpi/nos-scpi/ficommerce-proximite",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://www.fiducial-gerance.fr/content/download/1413/40299?version=3",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "http_429",
+          "detail": "Limite de consultations du site atteinte (429). Données précédentes conservées."
         },
         {
           "url": "https://fiducial-gerance.fr/content/download/1413/40299?version=3",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         },
         {
           "url": "https://www.fiducial-gerance.fr/content/download/578/file/Ficommerce%20Proximit%C3%A9%20-%20Rapport%20Annuel%202025.pdf?version=7",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "http_403",
+          "detail": "Accès automatisé refusé par le site de gestion (403). Données précédentes conservées."
         },
         {
           "url": "https://fiducial-gerance.fr/content/download/578/file/Ficommerce%20Proximit%C3%A9%20-%20Rapport%20Annuel%202025.pdf?version=7",
           "status": "error",
-          "kind": "http_503",
-          "detail": "Site de la société de gestion temporairement indisponible (503). Données précédentes conservées."
+          "kind": "timeout",
+          "detail": "Délai de réponse du site dépassé. Données précédentes conservées."
         }
       ]
     },
@@ -1135,9 +1142,7 @@
       "id": "rivoli-avenir-patrimoine",
       "name": "Rivoli Avenir Patrimoine",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.amundi-immobilier.com/Local-content/Producsheet/SCPI/RIVOLI-AVENIR-PATRIMOINE/Documents",
       "pdfRead": "PDF officiel lu (texte et positions)",
@@ -1439,9 +1444,7 @@
       "id": "sofidy-europe-invest",
       "name": "Sofidy Europe Invest",
       "status": "ok",
-      "changes": [
-        "liquidité / retraits"
-      ],
+      "changes": [],
       "message": "PDF officiel vérifié et indicateurs contrôlés",
       "source": "https://www.sofidy.com/solutions/sofidy-europe-invest/",
       "pdfRead": "PDF officiel lu (texte et positions)",
